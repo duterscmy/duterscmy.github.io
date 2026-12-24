@@ -4,7 +4,7 @@ date:           2026-09-18 00:01:00 +0800
 selected:       true
 pub:            "ICLR 2027"
 abstract: >-
-  Token-Level Calibrated Adaptive Parallel Decoding (TC-APD) uses token-specific confidence thresholds to accelerate diffusion language model decoding while preserving generation quality.
+  Token-Level Calibrated Adaptive Parallel Decoding (TELL) uses token-specific confidence thresholds to accelerate diffusion language model decoding while preserving generation quality.
 authors:
   - Mingyu Cao
   - Lingfei Qian
