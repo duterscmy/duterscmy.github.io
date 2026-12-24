@@ -13,7 +13,7 @@ authors:
   - Yan Wang
   - Liang He
   - Da Li
-  - Xilu Wang#
+  - Xilu Wang
   - Lu Yin#
 links:
   Paper: https://openreview.net/forum?id=bm5Bvszv36
