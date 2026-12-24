@@ -1,7 +1,7 @@
 ---
 title:          "ValuSpec: Plug-and-Play Candidate Valuation before Target Verification for Tree-Based Speculative Decoding"
 date:           2026-09-24 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "NeurIPS"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
